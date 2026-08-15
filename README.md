@@ -18,7 +18,7 @@ follows the same learning pattern: set parameters (with units and valid
 ranges shown) → click Run → see a live plot and formula-based result →
 optionally open "Theory" for a short explanation of the concept.
 
-![Home page](screenshots/Home-page.png)
+![Home page](source_code/screenshots/Home-page.png)
 
 ## Software Requirements
 - Scilab (developed and tested on Scilab 2026.1.0; should work on any
@@ -41,7 +41,7 @@ external toolboxes, ATOMS packages, or third-party dependencies.
 - **Reset to Defaults** on every experiment
 - **Dropdowns** for categorical choices (wave type, filter type, unit category) instead of numeric codes
 
-![Physics Lab menu](screenshots/Lab-menu-page.png)
+![Physics Lab menu](source_code/screenshots/Lab-menu-page.png)
 
 ## Labs & Experiments
 
@@ -53,7 +53,7 @@ external toolboxes, ATOMS packages, or third-party dependencies.
 | Simple Harmonic Motion | Displacement, velocity, acceleration; x = A cos(ωt+φ) |
 | Circular Motion | Centripetal acceleration and force; a_c = v²/r |
 
-![Projectile Motion](screenshots/Physics-experiment.png)
+![Projectile Motion](source_code/screenshots/Physics-experiment.png)
 
 ### Mathematics Lab
 | Experiment | What it demonstrates |
@@ -63,7 +63,7 @@ external toolboxes, ATOMS packages, or third-party dependencies.
 | Numerical Methods | Newton's method root-finding on x³ − x − 2 = 0 |
 | Function Explorer | Quadratic function, vertex, and discriminant |
 
-![Fourier Series](screenshots/Mathematics-experiment.png)
+![Fourier Series](source_code/screenshots/Mathematics-experiment.png)
 
 ### Electronics Lab
 | Experiment | What it demonstrates |
@@ -72,7 +72,7 @@ external toolboxes, ATOMS packages, or third-party dependencies.
 | RLC Circuit | Damped oscillation in a series RLC circuit |
 | Filter Response | Low-pass vs. high-pass frequency response |
 
-![RC Circuit](screenshots/Electronics-experiment.png)
+![RC Circuit](source_code/screenshots/Electronics-experiment.png)
 
 ### Signal Processing Lab
 | Experiment | What it demonstrates |
@@ -81,7 +81,7 @@ external toolboxes, ATOMS packages, or third-party dependencies.
 | FFT | Time-domain signal converted to frequency spectrum |
 | Noise Removal | Moving-average smoothing of a noisy signal |
 
-![Signal Generator with dropdown](screenshots/DSP-experiment.png)
+![Signal Generator with dropdown](source_code/screenshots/DSP-experiment.png)
 
 ### Utilities
 | Tool | What it does |
@@ -90,8 +90,8 @@ external toolboxes, ATOMS packages, or third-party dependencies.
 | Scientific Calculator | Evaluates any Scilab math expression |
 | CSV Viewer | Loads a CSV file, previews rows, plots a column, shows stats (mean/std/min/max) |
 
-![Utilities menu](screenshots/12_utilities.png)
-![CSV Viewer with data loaded](screenshots/CSV-viewer.png)
+![Utilities menu](source_code/screenshots/12_utilities.png)
+![CSV Viewer with data loaded](source_code/screenshots/CSV-viewer.png)
 
 ## Notable GUI Features
 Two features worth highlighting for GUI/interactivity evaluation:
@@ -100,19 +100,19 @@ Two features worth highlighting for GUI/interactivity evaluation:
 explanation of the concept and formula, so the tool teaches rather than
 just computes.
 
-![Theory popup](screenshots/Theory.png)
+![Theory popup](source_code/screenshots/Theory.png)
 
 **Input validation** — typing an invalid value into a parameter box
 highlights it in pink and falls back to the last valid value, instead of
 crashing or failing silently.
 
-![Invalid input flagged](screenshots/Wrong-input.png)
+![Invalid input flagged](source_code/screenshots/Wrong-input.png)
 
 **Dropdowns** — categorical choices (filter type, wave type, unit category)
 use `popupmenu` dropdowns instead of numeric codes, for both usability and
 GUI component variety.
 
-![Dropdown in use](screenshots/Drop-down.png)
+![Dropdown in use](source_code/screenshots/Drop-down.png)
 
 ## Sample Output (Correctness Verification)
 
@@ -120,19 +120,19 @@ GUI component variety.
 → Time of flight: 4.33 s, Max height: 22.94 m, Range: 91.86 m
 (matches the closed-form kinematic solution computed by hand)
 
-![Projectile Motion result](screenshots/Physics-experiment.png)
+![Projectile Motion result](source_code/screenshots/Physics-experiment.png)
 
 **Pendulum** — L=1 m, θ₀=15°, g=9.81 m/s²
 → Period T = 2.01 s
 (T = 2π√(L/g) = 2π√(1/9.81) ≈ 2.006 s — matches within rounding)
 
-![Pendulum result](screenshots/Pendulum-result.png)
+![Pendulum result](source_code/screenshots/Pendulum-result.png)
 
 **RLC Circuit** — Vs=5V, R=20Ω, L=100mH, C=100µF
 → ω₀ ≈ 316.23 rad/s, α ≈ 100, ωd ≈ 301.15 rad/s
 (ω₀ = 1/√(LC), α = R/(2L), ωd = √(ω₀² − α²) — all consistent with the plotted damped oscillation)
 
-![RLC Circuit result](screenshots/RLC-result.png)
+![RLC Circuit result](source_code/screenshots/RLC-result.png)
 
 ## Project Structure
 ```
